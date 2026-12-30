@@ -9,7 +9,6 @@ hero:
   signals:
     - "Remote worldwide"
     - "B2B preferred"
-    - "UTC+4 · US/EU overlap"
 
 experience:
   title: "Work experience"
